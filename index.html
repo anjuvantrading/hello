@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANJUVAN TRADING PTE. LTD. — Under Maintenance</title>
+  <meta
+    name="description"
+    content="anjuvan.com is currently undergoing scheduled maintenance. ANJUVAN TRADING PTE. LTD., Singapore."
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Inter (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            alabaster: '#FAF9F6',
+            charcoal: '#18181B',
+            slateMuted: '#52525B',
+            bronze: '#8B6F47',
+            stoneLine: '#E7E5E4',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #18181B;
+    }
+
+    /* Full-bleed aerial Maritime Port / container terminal background */
+    .maritime-bg {
+      background-image: url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=2070&q=80');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      filter: grayscale(16%) contrast(0.95);
+    }
+
+    /* Soft alabaster translucent gradient overlay for crisp legibility */
+    .alabaster-overlay {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.90) 0%, rgba(250, 249, 246, 0.84) 55%, rgba(243, 240, 233, 0.92) 100%);
+    }
+
+    /* Subtle architectural hairline grid */
+    .editorial-grid {
+      background-image:
+        linear-gradient(to right, rgba(139, 111, 71, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(139, 111, 71, 0.055) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, #000 35%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, #000 35%, transparent 100%);
+    }
+
+    /* Elevated white card with soft glassmorphism */
+    .editorial-card {
+      background-color: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid #E7E5E4;
+      box-shadow: 0 20px 50px rgba(24, 24, 27, 0.06), 0 1px 3px rgba(24, 24, 27, 0.03);
+    }
+
+    /* Smooth toast notification transition */
+    #toast {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+  </style>
+</head>
+<body class="min-h-screen font-sans antialiased relative overflow-x-hidden flex flex-col">
+
+  <!-- Background Layer: Maritime Port, Alabaster Overlay, Subtle Grid & Top Hairline Accent -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute inset-0 maritime-bg"></div>
+    <div class="absolute inset-0 alabaster-overlay"></div>
+    <div class="absolute inset-0 editorial-grid"></div>
+    <div
+      class="absolute top-0 inset-x-0 h-[1px]"
+      style="background: linear-gradient(90deg, transparent, rgba(139, 111, 71, 0.45), transparent);"
+    ></div>
+  </div>
+
+  <!-- Header: Pure Refined Editorial Typography (No Logo / No SVG Emblem) -->
+  <header class="relative z-10 w-full max-w-6xl mx-auto px-5 sm:px-8 pt-9 sm:pt-12 flex items-center justify-between gap-4">
+    <div class="flex flex-col">
+      <a
+        href="#"
+        class="font-serif text-xl sm:text-2xl font-semibold tracking-[0.18em] text-[#18181B] leading-none focus:outline-none"
+      >
+        ANJUVAN TRADING
+      </a>
+      <span class="text-[10px] sm:text-[11px] tracking-[0.26em] uppercase mt-2 font-medium text-[#52525B]">
+        PTE. LTD. &bull; SINGAPORE
+      </span>
+    </div>
+
+    <!-- Domain Pill -->
+    <div class="hidden sm:inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-[#E7E5E4] text-xs tracking-[0.1em] font-medium text-[#52525B]">
+      <span class="w-1.5 h-1.5 rounded-full bg-[#8B6F47]"></span>
+      anjuvan.com
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="relative z-10 flex-1 flex flex-col items-center justify-center w-full max-w-5xl mx-auto px-5 sm:px-8 py-12 sm:py-16">
+    <div class="w-full max-w-3xl text-center">
+
+      <!-- Subtle Pulsing Status Badge -->
+      <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#8B6F47]/[0.08] border border-[#8B6F47]/30 mb-8">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#8B6F47] opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#8B6F47]"></span>
+        </span>
+        <span class="text-[11px] sm:text-xs font-semibold tracking-[0.2em] uppercase text-[#6E5636]">
+          UNDER MAINTENANCE &bull; LAUNCHING SOON
+        </span>
+      </div>
+
+      <!-- Main Heading -->
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-[0.04em] leading-[1.1] text-[#18181B] mb-6">
+        ANJUVAN TRADING
+        <span class="block mt-1.5 text-2xl sm:text-3xl lg:text-4xl tracking-[0.14em] text-[#8B6F47] font-medium">
+          PTE. LTD.
+        </span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="text-sm sm:text-base lg:text-lg font-light leading-relaxed text-[#52525B] max-w-2xl mx-auto mb-10">
+        Our website is currently being crafted to support our global trade operations and international partnerships. We will be launching soon with a refined digital experience.
+      </p>
+
+      <!-- Interactive Notify Me Form -->
+      <div class="editorial-card rounded-2xl p-5 sm:p-6 max-w-xl mx-auto mb-12">
+        <form id="notifyForm" novalidate class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <div class="relative flex-1">
+            <label for="emailInput" class="sr-only">Email address</label>
+            <input
+              id="emailInput"
+              type="email"
+              required
+              placeholder="Enter your email address"
+              autocomplete="email"
+              class="w-full px-4 py-3.5 rounded-xl text-sm bg-[#FAF9F6]/90 border border-[#D6D3D1] text-[#18181B] placeholder:text-[#71717A] focus:outline-none focus:border-[#8B6F47] focus:ring-2 focus:ring-[#8B6F47]/20 transition-all"
+            />
+          </div>
+          <button
+            type="submit"
+            class="px-6 py-3.5 rounded-xl font-medium text-sm tracking-wide bg-[#18181B] text-[#FAF9F6] hover:bg-[#27272A] active:scale-[0.98] transition-all whitespace-nowrap cursor-pointer shadow-sm"
+          >
+            Notify Me When We Launch
+          </button>
+        </form>
+
+        <p id="formMessage" class="hidden text-left text-xs sm:text-sm mt-3 pl-1 font-medium" role="status" aria-live="polite"></p>
+        <p class="text-[11px] mt-3 text-left sm:text-center text-[#52525B]/80">
+          Receive a single notification when our official portal goes live. No spam.
+        </p>
+      </div>
+    </div>
+
+    <!-- Polished Contact Card -->
+    <section aria-label="Company Contact Information" class="w-full max-w-3xl editorial-card rounded-2xl p-6 sm:p-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+        <!-- Registered Office Address -->
+        <div class="pb-6 md:pb-0 md:pr-8 border-b md:border-b-0 md:border-r border-[#E7E5E4]">
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8B6F47] mb-2.5">
+            Registered Office
+          </h2>
+          <address class="not-italic text-sm leading-relaxed font-normal text-[#52525B]">
+            7030 ANG MO KIO AVENUE 5,<br />
+            #09-46, NORTHSTAR @ AMK,<br />
+            SINGAPORE 569880
+          </address>
+        </div>
+
+        <!-- Direct Inquiries / Email -->
+        <div class="md:pl-2 min-w-0">
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8B6F47] mb-2.5">
+            Direct Inquiries
+          </h2>
+          <a
+            href="mailto:anjuvantrading@gmail.com"
+            class="text-sm sm:text-[15px] font-medium text-[#18181B] hover:text-[#8B6F47] hover:underline break-all inline-block mb-3.5 transition-colors"
+          >
+            anjuvantrading@gmail.com
+          </a>
+          <div>
+            <button
+              id="copyEmailBtn"
+              type="button"
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium bg-[#FAF9F6] border border-[#E7E5E4] text-[#18181B] hover:bg-[#F3EFE9] hover:border-[#8B6F47]/50 transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5 text-[#8B6F47]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+              </svg>
+              <span id="copyBtnText">Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="relative z-10 w-full max-w-6xl mx-auto px-5 sm:px-8 pb-10 pt-6 text-center">
+    <div
+      class="w-full h-[1px] mb-6"
+      style="background: linear-gradient(90deg, transparent, #E7E5E4, transparent);"
+    ></div>
+    <p class="text-xs sm:text-[13px] tracking-wide text-[#52525B]">
+      &copy; 2026 ANJUVAN TRADING PTE. LTD. All rights reserved. &bull; anjuvan.com
+    </p>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 bg-[#18181B] text-[#FAF9F6] shadow-lg opacity-0 translate-y-3 pointer-events-none"
+  >
+    <svg class="w-4 h-4 text-[#D4B483]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+    </svg>
+    <span>Email address copied to clipboard!</span>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    (function () {
+      const notifyForm = document.getElementById('notifyForm');
+      const emailInput = document.getElementById('emailInput');
+      const formMessage = document.getElementById('formMessage');
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const copyBtnText = document.getElementById('copyBtnText');
+      const toast = document.getElementById('toast');
+
+      const COMPANY_EMAIL = 'anjuvantrading@gmail.com';
+      let toastTimer = null;
+
+      // Inline message helper for launch notification form
+      function showFormMessage(text, isError) {
+        formMessage.textContent = text;
+        formMessage.classList.remove('hidden');
+        formMessage.style.color = isError ? '#BE123C' : '#047857';
+      }
+
+      // Basic email format validation
+      function isValidEmail(email) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+      }
+
+      // Handle form submission
+      if (notifyForm) {
+        notifyForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const email = emailInput.value.trim();
+
+          if (!email) {
+            showFormMessage('Please enter your email address.', true);
+            emailInput.focus();
+            return;
+          }
+
+          if (!isValidEmail(email)) {
+            showFormMessage('Please enter a valid email address (e.g. name@company.com).', true);
+            emailInput.focus();
+            return;
+          }
+
+          showFormMessage(
+            'Thank you! We will notify ' + email + ' as soon as anjuvan.com launches.',
+            false
+          );
+          emailInput.value = '';
+        });
+      }
+
+      // Show toast confirmation
+      function showToast() {
+        toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+        }, 2400);
+      }
+
+      // Copy email using execCommand for iframe compatibility
+      function copyToClipboard(text) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast();
+          copyBtnText.textContent = 'Copied!';
+          setTimeout(function () {
+            copyBtnText.textContent = 'Copy Email';
+          }, 2000);
+        } catch (err) {
+          copyBtnText.textContent = 'Select email';
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', function () {
+          copyToClipboard(COMPANY_EMAIL);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
